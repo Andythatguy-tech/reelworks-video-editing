@@ -4,15 +4,18 @@
   document.title = (c.brandName || "ReelWorks") + " — Short-Form Video Editing";
   if (c.turnaround) {
     document.getElementById("turnaround").textContent = c.turnaround;
-    document.getElementById("faq-turnaround").textContent = c.turnaround + ". Monthly packs get priority.";
+    document.getElementById("faq-turnaround").textContent =
+      "48-hour turnaround on every video, counted from when we receive your footage. If we're late, your next video is free.";
   }
   var grid = document.getElementById("package-grid");
   (c.packages || []).forEach(function (p) {
     var card = document.createElement("article");
     card.className = "card package" + (p.popular ? " popular" : "");
     card.innerHTML =
-      (p.popular ? '<span class="badge">Most popular</span>' : "") +
-      "<h3></h3><div class='price'>$" + p.price + " <small>/ " + p.unit + "</small></div><p></p><ul>" +
+      (p.badge ? '<span class="badge">' + p.badge + "</span>" : "") +
+      "<h3></h3><div class='price'>$" + p.price + " <small>/ " + p.unit + "</small></div>" +
+      (p.perVideo ? "<div class='per-video'>" + p.perVideo + "</div>" : "") +
+      "<p></p><ul>" +
       p.features.map(function (f) { return "<li>" + f + "</li>"; }).join("") +
       "</ul><a class='btn' href='#contact'>Start with this</a>";
     card.querySelector("h3").textContent = p.name;
