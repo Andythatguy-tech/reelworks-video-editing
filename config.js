@@ -6,8 +6,7 @@
 window.SITE_CONFIG = {
   brandName: "ReelWorks",
   tagline: "Short-form video editing for busy businesses",
-  // TODO Andrew: replace with the real contact email (managed by an adult).
-  contactEmail: "hello@example.com",
+  contactEmail: "getreelworks@gmail.com",
   // Optional booking link, or leave "" to hide. Kept separate from Nexus.
   bookingUrl: "",
   turnaround: "Most edits back in 2–3 days",
