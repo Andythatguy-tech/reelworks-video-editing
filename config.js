@@ -37,6 +37,7 @@ window.SITE_CONFIG = {
         "2 revision rounds each",
         "48-hour turnaround — late = next video free",
         "Posting captions included",
+        "Founding-client rate locked 6 months",
         "No contract — pause or cancel anytime"
       ]
     },
@@ -54,6 +55,8 @@ window.SITE_CONFIG = {
         "2 revision rounds each",
         "48-hour turnaround — late = next video free",
         "No contract — pause or cancel anytime",
+        "First month: 13th video free",
+        "Founding-client rate locked 6 months",
         "Unused videos roll over 30 days",
         "Monthly content ideas list"
       ]
